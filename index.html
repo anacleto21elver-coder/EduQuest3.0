@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EducaNet</title>
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <img src="img/logo.png" class="logo" alt="EducaNet Logo">
+    <ul class="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#materias">Materias</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <button class="dark-mode-btn" onclick="toggleDarkMode()">🌙</button>
+  </nav>
+</header>
+
+<section id="inicio" class="hero">
+  <h1>Bienvenido a EducaNet</h1>
+  <p>Innovación educativa para tu aprendizaje.</p>
+  <a href="#materias" class="btn-primary">Explorar Materias</a>
+</section>
+
+<section id="materias" class="section">
+  <h2>Nuestras Materias</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="img/razonamiento.jpg" alt="Razonamiento Verbal">
+      <h3>Razonamiento Verbal</h3>
+      <p>Mejora tu comprensión y análisis verbal con ejercicios prácticos.</p>
+      <a href="https://denismatcv.blogspot.com/p/razonamiento-verbal.html?m=1" target="_blank" class="btn-link">Ir al curso</a>
+    </div>
+    <div class="card">
+      <img src="img/aritmetica.jpg" alt="Aritmética">
+      <h3>Aritmética</h3>
+      <p>Aprende operaciones básicas y resuelve problemas con lógica matemática.</p>
+      <a href="#" class="btn-link">Ver más</a>
+    </div>
+    <div class="card">
+      <img src="img/algebra.jpg" alt="Álgebra">
+      <h3>Álgebra</h3>
+      <p>Domina expresiones, ecuaciones y desarrolla pensamiento abstracto.</p>
+      <a href="#" class="btn-link">Ver más</a>
+    </div>
+    <div class="card">
+      <img src="img/geometria.jpg" alt="Geometría">
+      <h3>Geometría</h3>
+      <p>Explora formas, figuras y propiedades geométricas de manera dinámica.</p>
+      <a href="#" class="btn-link">Ver más</a>
+    </div>
+    <div class="card">
+      <img src="img/fisica.jpg" alt="Física">
+      <h3>Física</h3>
+      <p>Comprende las leyes que rigen el universo con ejemplos claros.</p>
+      <a href="#" class="btn-link">Ver más</a>
+    </div>
+  </div>
+</section>
+
+<section id="galeria" class="section">
+  <h2>Galería Educativa</h2>
+  <div class="gallery">
+    <img src="img/razonamiento.jpg" alt="Imagen 1">
+    <img src="img/algebra.jpg" alt="Imagen 2">
+    <img src="img/geometria.jpg" alt="Imagen 3">
+    <img src="img/aritmetica.jpg" alt="Imagen 4">
+  </div>
+</section>
+
+<section id="contacto" class="section">
+  <h2>Contacto</h2>
+  <form id="contact-form">
+    <input type="text" name="name" placeholder="Nombre" required>
+    <input type="email" name="email" placeholder="Correo" required>
+    <textarea name="message" placeholder="Mensaje" required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 EducaNet - Innovación Educativa</p>
+  <a href="https://wa.me/51999999999" class="whatsapp" target="_blank">💬</a>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
